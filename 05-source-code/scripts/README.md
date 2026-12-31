@@ -114,6 +114,42 @@ cmd /c ".venv\Scripts\python.exe odoo-bin shell -c %LOCALAPPDATA%\odoo-local\odo
 
 Chạy lại được: sản phẩm, tài khoản ngân hàng và người dùng đã có thì được dùng lại. Không chạy trên hệ thống thật khi chưa giải quyết bản quyền và chưa thay số tài khoản thật (BRD v0.8, CR-02).
 
+# Khóa Kinh tế học vĩ mô
+
+`soan_kinh_te_vi_mo.py` ghép file Word của từng chương với phần soạn thêm (mục tiêu, câu hỏi). `dung_khoa_kinh_te_vi_mo.py` dựng khóa trong Odoo từ nội dung đã duyệt. Hiện có chương 20 và 21, dựng ngày 31/12/2026 trên `streamline_elearning` (khóa id 240, chỉ người được mời mới thấy; script mời sẵn `hocvien` và `admin`).
+
+Nguồn và kết quả nằm trong `00-input/sources/kinh te vi mo macroeconomics/`, không đưa vào git vì viết lại từ slide của giảng viên UEH, chỉ dùng nội bộ:
+- `BaiHoc_AS-AD_v0.1.docx`: bài gốc, không sửa.
+- `soan-cXX.txt`: mỗi chương một file (`c00` là phần "Bắt đầu tại đây"). **Sửa nội dung và câu hỏi ở đây.** Cú pháp ghi ở đầu script.
+- `noi-dung-cXX.json`, `anh/`, `xem-truoc.html`: do script tạo ra, chạy lại sẽ bị ghi đè. Mở `xem-truoc.html` bằng trình duyệt để duyệt.
+
+Mỗi câu hỏi có mã `KTVM-Cxx-bài-Qyy`, mức độ (nhận biết, thông hiểu, vận dụng) và nguồn (câu gốc hay AI soạn), để sau này rút câu cho bài thi thử 25 câu trắc nghiệm và 2 câu tự luận.
+
+Chạy từ thư mục gốc dự án, chỉ cần Python, không cần Odoo:
+
+```powershell
+$env:PYTHONUTF8 = "1"
+python 05-source-code\scripts\soan_kinh_te_vi_mo.py
+```
+
+## Dựng khóa trong Odoo
+
+Cần đã cài `website_slides`, `survey`, `survey_answer_review` và `website_slides_quiz_retake`. Sao lưu cơ sở dữ liệu trước, rồi chạy:
+
+```powershell
+$env:PYTHONUTF8 = "1"
+cd "d:\tai-lieu-khoa-hoc\BAC\AI cho BA\Practice\OdooCE test\OdooCE20"
+cmd /c ".venv\Scripts\python.exe odoo-bin shell -c %LOCALAPPDATA%\odoo-local\odoo.conf -d streamline_elearning --no-http < ..\05-source-code\scripts\dung_khoa_kinh_te_vi_mo.py"
+```
+
+Mỗi chương có phần bài học (trắc nghiệm cuối bài) và phần **Ôn tập chương N**: bảng ghi nhớ, bài toán nhập đáp số, luyện tập tổng hợp, ôn câu sai, kiểm tra (đạt từ 70%). Số câu và số phút của từng chương nằm ở `DE_THI`.
+
+Thêm chương mới: tạo `soan-cXX.txt`, chạy script soạn, thêm chương vào `DE_THI`, rồi chạy script dựng. Script xếp phần theo số chương và cập nhật "Bắt đầu tại đây". Chương đã có **không** bị sửa, để giữ tiến độ học viên; muốn sửa chương đã dựng thì sửa trực tiếp trong Odoo hoặc xóa chương đó rồi dựng lại.
+
+Lưu ý:
+- Câu nhập số: Odoo chỉ nhận số khớp tuyệt đối, nên câu hỏi phải ghi rõ cách làm tròn. Khi sai, Odoo không hiện đáp số, nên script ghi đáp số vào lời giải thích.
+- Một tài khoản mở nhiều bài lần đầu trong cùng một giây thì đôi khi gặp lỗi 500, mở lại là được. Đây là giới hạn của Odoo khi cập nhật tiến độ, khóa Streamline cũng vậy.
+
 # Gỡ trung hòa bản thử và gửi email qua Mailtrap
 
 `streamline_elearning` là bản sao của `streamline_vn` đã bị Odoo trung hòa (neutralize). Vì vậy website hiện dòng "Cơ sở dữ liệu được vô hiệu hóa để kiểm thử", không gửi được email, và hầu hết tác vụ tự động (cron) bị tắt.

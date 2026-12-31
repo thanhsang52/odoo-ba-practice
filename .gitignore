@@ -6,6 +6,8 @@
 # and the STREAMLINE-ENGLISH website source has no licence. Internal use only.
 /00-input/sources/1st_Steamline english Departures/
 /00-input/sources/STREAMLINE-ENGLISH/
+# Macroeconomics course: rewritten from a UEH lecturer's slides. Internal use until the lecturer agrees.
+/00-input/sources/kinh te vi mo macroeconomics/
 # Large source PDFs
 *.pdf
 
