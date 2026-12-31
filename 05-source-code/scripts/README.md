@@ -61,17 +61,18 @@ Trong phần quản trị, các hạng nằm ở thẻ **Lộ trình** của kh�
 
 # Bản thử Streamline English Departures
 
-`dung_khoa_streamline.py` dựng khóa **Streamline English Departures (bản thử nội bộ)**. Hiện đã có unit 1–50, chia thành các khối 10 unit. Khóa chỉ dùng nội bộ, vì sách và bài nghe thuộc bản quyền Oxford University Press:
+`dung_khoa_streamline.py` dựng khóa **Streamline English Departures (bản thử nội bộ)**. Đã có đủ 80 unit của sách, chia thành 8 khối 10 unit. Khóa chỉ dùng nội bộ, vì sách và bài nghe thuộc bản quyền Oxford University Press:
 - Khóa chỉ hiện với người được mời. Script tự mời tài khoản `hocvien`.
 - File nghe và ảnh không để public. Đường dẫn của chúng có mã truy cập, nên chỉ ai xem được bài học mới thấy.
 
 Nguồn, trong `00-input/sources/1st_Steamline english Departures/` (không đưa vào git):
-- `noi-dung-uAA-BB.json`, mỗi file là một khối 10 unit (hiện có 01-10 đến 41-50): lời bài, ghi chú ngữ pháp, câu trắc nghiệm (6–7 câu mỗi unit) và lời giải thích. Từ unit 11, lời bài chép theo ảnh trang sách.
+- `noi-dung-uAA-BB.json`, mỗi file là một khối 10 unit (01-10 đến 71-80): lời bài, ghi chú ngữ pháp, câu trắc nghiệm (6–7 câu mỗi unit) và lời giải thích. Từ unit 11, lời bài chép theo ảnh trang sách.
+  - Unit 76 (A night out) trong sách chỉ có tranh, không có lời. Đoạn kể trong bài do nhóm soạn để luyện tập và có ghi rõ như vậy ở đầu bài.
   - Lời bài chép theo sách, có đối chiếu file `.lrc` của website `STREAMLINE-ENGLISH`. File `.lrc` có vài chỗ sai, ví dụ unit 4.
   - Câu hỏi do AI soạn nháp, **chưa được giáo viên duyệt**.
 - `NN.mp3`: bài nghe. Không có cho unit 3, 20, 40, 53, 60, 68, 70, 76, 78, 80.
 - `trang-scan/pageNN.jpg`: ảnh trang sách 6–96 (unit n từ 6 trở đi nằm ở trang n+10), xuất từ PDF ở 110 dpi bằng PyMuPDF.
-- Ảnh màu vẽ lại lấy từ `00-input/sources/STREAMLINE-ENGLISH/img/1_NN*.webp` khi website có.
+- Ảnh màu vẽ lại lấy từ `00-input/sources/STREAMLINE-ENGLISH/img/1_NN*.webp` khi website có. Nếu không thấy thư mục đó, script tìm ở `STREAMLINE-ENGLISH/img/` nằm cạnh thư mục dự án (trên máy này dữ liệu website để ngoài repo).
 
 Khóa gồm:
 
@@ -97,7 +98,7 @@ Chạy giống các script trên. Cần đã cài `website_slides`, `survey` và
 cmd /c ".venv\Scripts\python.exe odoo-bin shell -c %LOCALAPPDATA%\odoo-local\odoo.conf -d streamline_elearning --no-http < ..\05-source-code\scripts\dung_khoa_streamline.py"
 ```
 
-Chạy lại thì script chỉ thêm vào cuối khóa các khối chưa có (nhận biết theo tên phần `Unit AA–BB`). Khối đã có không bị đụng tới, nên tiến độ học viên được giữ. Muốn thêm unit 51–60 thì tạo `noi-dung-u51-60.json` cùng định dạng rồi chạy lại. Muốn sửa một khối đã dựng thì xóa phần đó (các bài của khối và phần ôn tập) cùng hai bài Khảo sát `Streamline Departures: luyện tập/kiểm tra unit AA–BB`, rồi chạy lại; khối được thêm lại ở cuối khóa nên cần sắp lại thứ tự.
+Chạy lại thì script chỉ thêm vào cuối khóa các khối chưa có (nhận biết theo tên phần `Unit AA–BB`). Khối đã có không bị đụng tới, nên tiến độ học viên được giữ. Muốn thêm khối mới thì tạo `noi-dung-uAA-BB.json` cùng định dạng rồi chạy lại. Muốn sửa một khối đã dựng thì xóa phần đó (các bài của khối và phần ôn tập) cùng hai bài Khảo sát `Streamline Departures: luyện tập/kiểm tra unit AA–BB`, rồi chạy lại; khối được thêm lại ở cuối khóa nên cần sắp lại thứ tự.
 
 # Bán khóa Streamline English Departures (CR-02)
 

@@ -20,7 +20,10 @@ from pathlib import Path
 
 DB_CHO_PHEP = 'streamline_elearning'
 NGUON = Path('../00-input/sources/1st_Steamline english Departures')
-ANH_WEB = Path('../00-input/sources/STREAMLINE-ENGLISH/img')
+# Ảnh vẽ lại của website STREAMLINE-ENGLISH: chỗ để theo 00-input/README.md, hoặc thư mục
+# cạnh dự án (có máy để dữ liệu website ở ngoài repo).
+ANH_WEB = next((p for p in (Path('../00-input/sources/STREAMLINE-ENGLISH/img'), Path('../../../STREAMLINE-ENGLISH/img'))
+                if p.is_dir()), Path('../00-input/sources/STREAMLINE-ENGLISH/img'))
 TEN_KHOA = 'Streamline English Departures (bản thử nội bộ)'
 TEN_KHOA_CU = 'Streamline English Departures: unit 1–10 (bản thử)'
 MO_TA_KHOA = ('<p>Bản thử nội bộ giáo trình Streamline English Departures, gồm bài nghe, lời bài, ngữ pháp '
