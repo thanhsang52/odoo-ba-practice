@@ -21,7 +21,7 @@
 | 0.1 | 2026-12-20 | BA Team | Bản đầu tiên, viết từ BRD v0.6 và các tài liệu đầu vào | Chưa duyệt |
 | 0.2 | 2026-12-22 | BA Team | - Thêm UR-22 (hiện đúng hình của câu hỏi) để đáp ứng BR-03. <br>- Nâng UC-09, UR-19 từ S lên M cho khớp BR-19. <br>- Ghi phương án BA cho UQ-03, UR-13 và ngoại lệ của UC-12, UC-13 | Chưa duyệt |
 | 0.3 | 2026-12-23 | BA Team | Theo CR-02 của BRD v0.8 (khóa thu phí): <br>- Thêm nhóm người dùng NG-08 (kế toán). <br>- Thêm UC-17 (mua khóa thu phí bằng chuyển khoản), UC-18 (xác nhận chuyển khoản, làm hóa đơn). <br>- Thêm UR-23 đến UR-26 (học viên) và UR-42 đến UR-47 (đội ngũ), UQ-09, UQ-10. <br>- Sửa mục 1.2, 2, 4, 9, 10. <br>- Sơ đồ ca sử dụng lên v0.2 (thêm UC-17, UC-18); bản v0.1 ở `archive/use-case/` | Chưa duyệt |
-| 0.4 | 2026-12-31 | BA Team | Theo CR-03 của BRD v0.10 (ứng dụng Android học offline): <br>- Thêm UC-19 đến UC-22 (cài và đăng nhập, học offline, làm trắc nghiệm, gửi kết quả). <br>- Thêm mục 6.3: UR-48 đến UR-60; QE-06, QE-07; UQ-11 đến UQ-13. <br>- Sửa mục 1.2, 1.3, 2, 3, 4, 8, 9, 10. <br>- Sơ đồ ca sử dụng phía học viên lên v0.3; bản v0.2 ở `archive/use-case/`. <br>- User story chưa cập nhật theo CR-03 | Chưa duyệt |
+| 0.4 | 2026-12-31 | BA Team | Theo CR-03 của BRD v0.10 (ứng dụng Android học offline): <br>- Thêm UC-19 đến UC-22 (cài và đăng nhập, học offline, làm trắc nghiệm, gửi kết quả). <br>- Thêm mục 6.3: UR-48 đến UR-60; QE-06, QE-07; UQ-11 đến UQ-13. <br>- Sửa mục 1.2, 1.3, 2, 3, 4, 8, 9, 10. <br>- Sơ đồ ca sử dụng phía học viên lên v0.3; bản v0.2 ở `archive/use-case/`. <br>- Cùng ngày: user story v0.4 đã cập nhật theo CR-03 (US-052 đến US-066) | Chưa duyệt |
 
 **Nguồn sử dụng**
 
