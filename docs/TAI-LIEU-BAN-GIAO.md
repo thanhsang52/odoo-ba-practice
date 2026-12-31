@@ -239,7 +239,8 @@ cd "d:\tai-lieu-khoa-hoc\BAC\AI cho BA\Practice\OdooCE test\OdooCE20"
 ### Bản thử Streamline English Departures (22/12/2026)
 
 - Khóa **Streamline English Departures (bản thử nội bộ)** (id 232) lúc đầu chỉ hiện với người được mời (tài khoản `hocvien`). Từ 23/12/2026 khóa được bán thử, xem mục dưới.
-- Ngày 22/12/2026 đã có unit 1–50, chia thành 5 khối 10 unit; mỗi khối có phần ôn tập và kiểm tra riêng. Unit 51–80 sẽ làm tiếp sau. Bản sao lưu trước khi thêm unit 11 trở đi: `streamline_elearning_truoc_unit11-80_2026-12-22.dump`.
+- Ngày 22/12/2026 đã có unit 1–50, chia thành 5 khối 10 unit; mỗi khối có phần ôn tập và kiểm tra riêng. Bản sao lưu trước khi thêm unit 11 trở đi: `streamline_elearning_truoc_unit11-80_2026-12-22.dump`.
+- Ngày 31/12/2026 đã làm xong unit 51–80, nên khóa có đủ 80 unit của sách (8 khối, 120 mục). Bản sao lưu trước khi thêm: `streamline_elearning_truoc_unit51-80_2026-12-31.dump`; sau khi thêm: `streamline_elearning_unit1-80_2026-12-31.dump`.
 - Không đưa lên website thật: sách và bài nghe thuộc bản quyền Oxford University Press.
 - Script dựng khóa và cách chạy: `05-source-code/scripts/README.md`, mục cuối. Nội dung nằm trong `00-input/sources/1st_Steamline english Departures/noi-dung-uAA-BB.json`, mỗi file một khối 10 unit.
 - Câu hỏi do AI soạn nháp, chưa được giáo viên duyệt.
