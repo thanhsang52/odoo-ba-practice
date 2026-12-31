@@ -13,7 +13,7 @@
 > - Ưu tiên theo MoSCoW, lấy theo yêu cầu người dùng (UR) mà yêu cầu phần mềm đáp ứng.
 > - Các yêu cầu thuộc CR-01 (một khóa nhiều hạng) còn chờ anh Nam duyệt phần phạm vi.
 > - Các yêu cầu thuộc CR-02 (khóa tiếng Anh thu phí, mục 3.12) còn chờ anh Nam duyệt (BRD OI-16). "[Bản thử: đạt]" của CR-02 là kết quả chạy thử ngày 23/12/2026 trên `streamline_elearning`.
-> - Các yêu cầu thuộc CR-03 (ứng dụng Android học offline, mục 3.13) còn chờ anh Nam duyệt (BRD OI-19). "[Bản thử: đạt]" của CR-03 là kết quả ngày 31/12/2026: kiểm thử tự động của module (6 bài) và của ứng dụng (17 bài), chạy tay trên máy ảo Android 16, và một phần trên điện thoại thật Android 13. Yêu cầu nào mới chỉ có kiểm thử tự động thì ghi rõ.
+> - Các yêu cầu thuộc CR-03 (ứng dụng Android học offline, mục 3.13) còn chờ anh Nam duyệt (BRD OI-19). "[Bản thử: đạt]" của CR-03 là kết quả ngày 31/12/2026: kiểm thử tự động của module (9 bài) và của ứng dụng (17 bài), chạy tay trên máy ảo Android 16, và một phần trên điện thoại thật Android 13. Yêu cầu nào mới chỉ có kiểm thử tự động thì ghi rõ.
 
 ## 0. Kiểm soát tài liệu
 
@@ -23,7 +23,7 @@
 | 0.2 | 2026-12-22 | BA Team | - Thêm FR-RES-04 (hiện đúng hình) cho UR-22, BR-03. <br>- Nâng FR-PRG-01 đến 03 từ S lên M cho khớp BR-19. <br>- OI-SRS-05: thêm câu nối. <br>- Thêm mục 4.5 (trạng thái câu hỏi) và mục 6.1 (wireframe). <br>- Bảng 5.2: thêm cột lời giải thích viết lại. <br>- Ghi phương án BA cho FR-EXM-06, FR-RES-01, FR-RPT | Chưa duyệt |
 | 0.3 | 2026-12-22 | BA Team | Theo góp ý của giảng viên: Odoo là hệ thống nội bộ (back-office), nay mở cho học viên bên ngoài nên phải nói rõ phân quyền. <br>- Thêm mục 3.11 (người dùng và phân quyền): loại tài khoản, 7 vai trò, ma trận quyền, FR-ROL-01 đến 11, lưu ý dùng chung hệ thống với shop. <br>- NFR-06: trỏ tới FR-ROL-05, 10. <br>- Mục 5.3, 8, 9 (thêm OI-SRS-07 đến 10) và Phụ lục A: cập nhật theo mục 3.11 | Chưa duyệt |
 | 0.4 | 2026-12-23 | BA Team | Theo CR-02 của BRD v0.8: bán khóa tiếng Anh Streamline English Departures giá 10.000 đồng, trả bằng chuyển khoản, kế toán xác nhận thì học viên mới vào học. <br>- Thêm mục 3.12 (bán khóa thu phí): FR-PAY-01 đến 12, ghi kết quả chạy thử. <br>- Mục 3.11: thêm vai trò ROL-KT (kế toán), thêm cột và dòng vào ma trận quyền. <br>- Mục 1.1, 2.1, 2.2, 2.3 (RB-06; sửa đường dẫn sau khi sắp xếp lại repo), 5.1, 5.3, 6 (IF-07, IF-08), 7 (NFR-14), 8, 9 (OI-SRS-11 đến 13), Phụ lục A. <br>- Cùng ngày: truy vết FR-PAY về UR của URD v0.3, đóng OI-SRS-12. <br>- Cùng ngày: thêm FR-PAY-13 và OI-SRS-14 (khách vãng lai mua khóa không đăng nhập; chọn xử lý tay) | Chưa duyệt |
-| 0.5 | 2026-12-31 | BA Team | Theo CR-03 của BRD v0.10: ứng dụng Android học offline. <br>- Thêm mục 3.13: FR-APP-01 đến 25, ghi kết quả chạy thử và phần chưa làm. <br>- Thêm BRL-09 đến BRL-12, mục 5.4 (dữ liệu trên điện thoại), IF-09, IF-10, mục 6.2 (API), NFR-15 đến NFR-19, OI-SRS-15 đến 19. <br>- Sửa mục 1.1, 1.2, 2.1 đến 2.4, 3.11.3, 5.1, 5.3, 8, Phụ lục A. <br>- FR-ROL-10 áp dụng thêm cho module `website_slides_mobile_api` | Chưa duyệt |
+| 0.5 | 2026-12-31 | BA Team | Theo CR-03 của BRD v0.10: ứng dụng Android học offline. <br>- Thêm mục 3.13: FR-APP-01 đến 25, ghi kết quả chạy thử và phần chưa làm. <br>- Thêm BRL-09 đến BRL-12, mục 5.4 (dữ liệu trên điện thoại), IF-09, IF-10, mục 6.2 (API), NFR-15 đến NFR-19, OI-SRS-15 đến 19. <br>- Sửa mục 1.1, 1.2, 2.1 đến 2.4, 3.11.3, 5.1, 5.3, 8, Phụ lục A. <br>- FR-ROL-10 áp dụng thêm cho module `website_slides_mobile_api`. <br>- Cùng ngày: sửa trong mã và cập nhật trạng thái FR-APP-01 (từ chối HTTP), 03 (đổi mật khẩu), 23 (tiếng Việt), 24 (màn hình nhật ký); đóng OI-SRS-15 | Chưa duyệt |
 
 **Tài liệu liên quan:** `BRD-AI-Course-Authoring-v0.10_VI.md`, `URD-AI-Course-Authoring-v0.4_VI.md`, `Danh-gia-ung-dung-Android_VI.md` (CR-03), `05-source-code/mobile_app/README.md`, `odoo-system-and-pilot-results.md` (S6), `content-expert-interview.md` (S5), `05-source-code/scripts/README.md`, mã nguồn trong `05-source-code/custom_addons/`.
 
@@ -106,8 +106,8 @@ flowchart LR
 | `website_sale_slides`, `payment_custom` (chuyển khoản), `account`, `l10n_vn` | Có sẵn của Odoo | Bán khóa qua giỏ hàng, chuyển khoản, hóa đơn, bút toán (CR-02) | Đã cài trên bản thử 23/12/2026 |
 | `website_sale_slides_no_cod` | Module viết thêm | Ẩn COD khi giỏ có khóa học (FR-PAY-04) | [Bản thử: đạt] 3/3 kiểm thử |
 | `05-source-code/scripts/ban_khoa_streamline.py` | Script chạy bằng `odoo-bin shell` | Cấu hình khóa thu phí, sản phẩm, chuyển khoản, tài khoản thử (CR-02) | Đã chạy trên bản thử |
-| `website_slides_mobile_api` | Module viết thêm | API cho ứng dụng: đăng nhập, danh sách khóa và bài, tải bài, đồng bộ (CR-03) | [Bản thử: đạt] 6/6 kiểm thử; đã cài trên `streamline_elearning` 31/12/2026 |
-| `05-source-code/mobile_app` | Ứng dụng Android (Flutter) | Học offline, đồng bộ (CR-03) | [Bản thử: đạt] 17/17 kiểm thử, bản 1.1.1 |
+| `website_slides_mobile_api` | Module viết thêm | API cho ứng dụng: đăng nhập, danh sách khóa và bài, tải bài, đồng bộ (CR-03) | [Bản thử: đạt] 9/9 kiểm thử, bản 1.1.0; đã cài trên `streamline_elearning` 31/12/2026 |
+| `05-source-code/mobile_app` | Ứng dụng Android (Flutter) | Học offline, đồng bộ (CR-03) | [Bản thử: đạt] 17/17 kiểm thử, bản 1.1.2 |
 
 ### 2.3 Ràng buộc thiết kế
 
@@ -304,7 +304,7 @@ C = được làm; O = chỉ với dữ liệu của chính mình; P = chỉ v�
 | Xác nhận đơn khóa thu phí (mở khóa), tạo hóa đơn, ghi nhận thanh toán | — | — | — | C | Nếu có quyền Bán hàng: xác nhận được đơn (OI-SRS-11) | C |
 | Đánh dấu tin cậy tài khoản ngân hàng của công ty | — | — | — | C | — | — |
 | Dùng ứng dụng Android (CR-03) | — | C, với khóa đã ghi danh | C, với khóa đã ghi danh | C, với khóa đã ghi danh | C, nếu tự ghi danh | C, nếu tự ghi danh |
-| Xem nhật ký kết quả gửi từ ứng dụng (CR-03) | — | — | — (OI-SRS-18) | C (chưa có màn hình, FR-APP-24) | — | — |
+| Xem nhật ký kết quả gửi từ ứng dụng (CR-03) | — | — | — (OI-SRS-18) | C (FR-APP-24) | — | — |
 
 Odoo đặt quyền theo nhóm, nên ma trận này đạt được bằng cách gán nhóm như bảng 3.11.2, không cần viết thêm. Có ba ngoại lệ:
 - Lộ trình: module `website_slides_track` cho Officer sửa lộ trình của mọi khóa, không giới hạn theo người phụ trách. Đợt 1 chỉ có một khóa nên chấp nhận được.
@@ -362,9 +362,9 @@ Luồng nghiệp vụ: BRD mục 7.6; ca sử dụng: URD UC-19 đến UC-22. M�
 
 | ID | Hệ thống phải… | Truy vết | Ưu tiên | Trạng thái |
 |---|---|---|---|---|
-| FR-APP-01 | Cho nhập địa chỉ website khi đăng nhập; không ghi `https://` thì tự thêm. Kiểm tra địa chỉ đó là website Odoo và có module API; nếu không thì báo riêng từng lỗi. Từ chối địa chỉ HTTP, trừ `localhost` để chạy thử | UR-48 | S | [Bản thử: đạt], trừ phần từ chối HTTP: [Bản thử: chưa]. Ứng dụng chưa tự kiểm tra, chỉ đặt trong cấu hình mạng của Android `[Cần kiểm chứng: thư viện mạng của Flutter có theo cấu hình này không]`. Nếu không thì mật khẩu có thể bị gửi đi không mã hóa khi học viên gõ `http://` |
+| FR-APP-01 | Cho nhập địa chỉ website khi đăng nhập; không ghi `https://` thì tự thêm. Kiểm tra địa chỉ đó là website Odoo và có module API; nếu không thì báo riêng từng lỗi. Từ chối địa chỉ HTTP, trừ `localhost` để chạy thử | UR-48 | S | [Bản thử: đạt]. Từ chối HTTP: ứng dụng tự kiểm tra từ bản 1.1.2, có kiểm thử tự động |
 | FR-APP-02 | Đăng nhập bằng tên đăng nhập và mật khẩu của website. Sai thì báo "Sai tên đăng nhập hoặc mật khẩu". Tài khoản bật xác thực hai lớp thì từ chối và nói lý do. Không lưu mật khẩu trên điện thoại | UR-48 | S | [Bản thử: đạt]. Tài khoản hai lớp: đã viết, chưa thử |
-| FR-APP-03 | Cấp token có hạn 90 ngày `[Đề xuất của BA]`, chỉ mở được API của ứng dụng. Mỗi máy một token: đăng nhập lại trên cùng máy hoặc đăng xuất (khi có mạng) thì token cũ hết hiệu lực. Token hết hạn thì mời đăng nhập lại, giữ nguyên bài đã tải và kết quả chờ gửi | UR-48, UR-53 | S | [Bản thử: đạt]. Đổi mật khẩu không thu hồi token: OI-SRS-15 |
+| FR-APP-03 | Cấp token có hạn 90 ngày `[Đề xuất của BA]`, chỉ mở được API của ứng dụng. Mỗi máy một token: đăng nhập lại trên cùng máy hoặc đăng xuất (khi có mạng) thì token cũ hết hiệu lực. Mật khẩu của tài khoản bị đổi (tự đổi, đặt lại qua email, hoặc quản trị viên đổi) thì mọi token của ứng dụng hết hiệu lực. Token hết hạn thì mời đăng nhập lại, giữ nguyên bài đã tải và kết quả chờ gửi | UR-48, UR-53 | S | [Bản thử: đạt]. Đổi mật khẩu: đạt ở kiểm thử tự động |
 | FR-APP-04 | Giữ dữ liệu riêng cho mỗi cặp website và tài khoản. Khi đăng xuất, giữ lại bài đã tải và kết quả chờ gửi; còn kết quả chờ gửi thì cảnh báo và nêu số lượng | UR-48, UR-53 | S | [Bản thử: đạt]. Giữ hay xóa bài: URD UQ-12 |
 | FR-APP-05 | Chỉ trả về khóa đã đăng mà người dùng đã ghi danh, kèm phần trăm hoàn thành | UR-49 | S | [Bản thử: đạt] |
 | FR-APP-06 | Hiện bài theo từng phần của khóa, cho biết: đã học, đã tải, có bản mới, số câu trắc nghiệm, phải làm trên website. Khóa có lộ trình thì chỉ hiện bài của lộ trình đang chọn (FR-TRK-08) | UR-49, UR-54, UR-57 | S | [Bản thử: đạt]. Với lộ trình: chưa có kiểm thử tự động |
@@ -399,8 +399,8 @@ Luồng nghiệp vụ: BRD mục 7.6; ca sử dụng: URD UC-19 đến UC-22. M�
 | ID | Hệ thống phải… | Truy vết | Ưu tiên | Trạng thái |
 |---|---|---|---|---|
 | FR-APP-22 | Ở mọi đường dẫn API: chỉ cho xem và ghi trên khóa đã đăng mà chính người dùng đã ghi danh. Đổi mã khóa hoặc mã bài của người khác thì trả lỗi 404. Chỉ cấp quyền tải tệp gắn với đúng bài đang tải (FR-ROL-05, 10) | UR-49; NFR-06 | S | [Bản thử: đạt], có kiểm thử với người chưa ghi danh, bài chưa đăng và tệp của bài khác |
-| FR-APP-23 | Thông báo của module hiện bằng tiếng Việt, có `i18n/vi.po` (RB-02, NFR-09) | UR-48; QE-01 | S | [Bản thử: chưa]. Module chưa có `vi.po`, nên hai thông báo còn tiếng Anh: tài khoản hai lớp, và bài chỉ làm trực tuyến |
-| FR-APP-24 | Cho ROL-QT xem nhật ký kết quả gửi từ ứng dụng, lọc theo học viên, bài và trạng thái | UR-60 | S | [Bản thử: chưa]. Dữ liệu và quyền đọc đã có; chưa có màn hình |
+| FR-APP-23 | Thông báo của module hiện bằng tiếng Việt, có `i18n/vi.po` (RB-02, NFR-09) | UR-48; QE-01 | S | [Bản thử: đạt], có kiểm thử tự động |
+| FR-APP-24 | Cho ROL-QT xem nhật ký kết quả gửi từ ứng dụng, lọc theo học viên, bài và trạng thái | UR-60 | S | [Bản thử: đạt] ở kiểm thử tự động. Menu eLearning → Báo cáo → Kết quả từ ứng dụng |
 | FR-APP-25 | Phát hành APK ký bằng khóa riêng của công ty; bản sau cài đè được lên bản trước mà không mất dữ liệu | UR-48 | S | Cài đè giữ dữ liệu: [Bản thử: đạt]. Khóa riêng: [Bản thử: chưa], đang dùng khóa debug (OI-SRS-16) |
 
 ## 4. Quy tắc nghiệp vụ dùng trong phần mềm
@@ -558,7 +558,7 @@ Mô tả thành phần của từng màn hình: `../../03-ui-prototype/Wireframe
 | WF-03 | Kết quả thi thử, xem lại từng câu | FR-RES-01 đến 04 |
 | WF-04 | Báo cáo tuần | FR-RPT-01 đến 05 |
 
-Ứng dụng Android (CR-03) không có wireframe riêng: bản chạy được 1.1.1 dùng làm bản mẫu giao diện `[Phương án BA]`.
+Ứng dụng Android (CR-03) không có wireframe riêng: bản chạy được 1.1.2 dùng làm bản mẫu giao diện `[Phương án BA]`.
 
 ### 6.2 API của ứng dụng (CR-03)
 
@@ -616,13 +616,13 @@ Các con số dưới đây là đề xuất của BA, cần anh Nam (mục tiê
 | NFR-01 đến 03 | Đo trên máy chủ thật sau DEP-01 | Anh Khôi |
 | FR-ROL | Kiểm thử tự động của FR-ROL-10. Trên hệ thống thật: đăng ký một tài khoản mới rồi thử mở `/odoo` (FR-ROL-01); đăng nhập bằng tài khoản nhân viên shop, kiểm tra không thấy menu eLearning, Surveys; rà danh sách người dùng nội bộ và nhóm (FR-ROL-03) | Anh Khôi |
 | FR-PAY | Kiểm thử tự động của `website_sale_slides_no_cod` (3 bài). Làm thử cả luồng bằng trình duyệt trên điện thoại: khách xem giá → đăng ký → mua → chọn chuyển khoản → kế toán xác nhận → học viên vào học → hóa đơn, thanh toán. Đối chiếu bút toán với kế toán | Anh Khôi, kế toán |
-| FR-APP, NFR-15 đến 19 (CR-03) | Kiểm thử tự động: `website_slides_mobile_api` (6 bài), `mobile_app` (17 bài). Làm thử trên điện thoại thật với website HTTPS: tải bài → bật chế độ máy bay → học, làm trắc nghiệm → tắt ứng dụng → có mạng → đối chiếu tiến độ trên website. Thử thêm: gỡ học viên khỏi khóa; sửa câu hỏi sau khi học viên đã tải bài | Anh Khôi |
+| FR-APP, NFR-15 đến 19 (CR-03) | Kiểm thử tự động: `website_slides_mobile_api` (9 bài), `mobile_app` (17 bài). Làm thử trên điện thoại thật với website HTTPS: tải bài → bật chế độ máy bay → học, làm trắc nghiệm → tắt ứng dụng → có mạng → đối chiếu tiến độ trên website. Thử thêm: gỡ học viên khỏi khóa; sửa câu hỏi sau khi học viên đã tải bài | Anh Khôi |
 
 **Điều kiện ra mắt** `[Đề xuất của BA]`: mọi FR ưu tiên M đạt; FR-ENR-02 (email), FR-EXM-08 (không chứng nhận), FR-EXM-09 (thi lại), FR-IMP-01 (chỉ nhập câu Đạt), FR-ROL-01, 05, 10 (phân quyền) và FR-ROL-07 (captcha, vì bật đăng ký công khai) phải đạt; NFR-01, 04, 05, 07 đạt.
 
 **Điều kiện bán thật khóa thu phí (CR-02)** `[Đề xuất của BA]`: anh Nam duyệt CR-02; giải quyết bản quyền (RB-06); FR-PAY-01 đến 08 đạt trên hệ thống thật, làm bằng trình duyệt; tài khoản ngân hàng thật đã được tin cậy; kế toán chốt FR-PAY-11; DEP-01 xong để có FR-PAY-12.
 
-**Điều kiện dùng thật ứng dụng Android (CR-03)** `[Đề xuất của BA]`: anh Nam duyệt CR-03 và phân công người bảo trì (OI-19); mọi FR-APP ưu tiên S đạt, trong đó FR-APP-01 (từ chối HTTP), 23, 24, 25 hiện chưa xong; đã làm thử với website HTTPS thật; chốt OI-SRS-15 và OI-SRS-16. Khóa Streamline chỉ dùng nội bộ (RB-08).
+**Điều kiện dùng thật ứng dụng Android (CR-03)** `[Đề xuất của BA]`: anh Nam duyệt CR-03 và phân công người bảo trì (OI-19); mọi FR-APP ưu tiên S đạt, trong đó FR-APP-25 hiện chưa xong; đã làm thử với website HTTPS thật; chốt OI-SRS-16. Khóa Streamline chỉ dùng nội bộ (RB-08).
 
 ## 9. Hạng mục mở của SRS
 
@@ -644,7 +644,7 @@ Các hạng mục mở của BRD (OI-) và câu hỏi của URD (UQ-) vẫn áp 
 | OI-SRS-12 | ~~URD v0.2 chưa có UR cho việc mua khóa thu phí~~ **Đã đóng 23/12/2026:** URD v0.3 thêm UR-23 đến UR-26, UR-42 đến UR-47, UC-17, UC-18 | Mục 3.12, Phụ lục A | BA Team | Đã xong |
 | OI-SRS-13 | Chuyển thiếu, thừa tiền hoặc quên ghi mã đơn thì kế toán xử lý thế nào trên Odoo (hủy đơn, chờ bổ sung, hoàn lại)? | FR-PAY-05, 06, 09 | Anh Nam, kế toán | Trước khi bán thật |
 | OI-SRS-14 | Khách vãng lai mua khóa (FR-PAY-13): (1) đóng trang cảm ơn mà chưa tạo tài khoản thì không tự vào học được, chỉ chờ kế toán cấp quyền portal, mà email mời chưa gửi được (DEP-01); (2) người đã có tài khoản nhưng mua khi chưa đăng nhập thì Odoo tạo liên hệ mới trùng email và ghi danh vào liên hệ mới, đăng nhập tài khoản cũ không thấy khóa. **Đã chọn 23/12/2026: giữ nguyên Odoo, xử lý tay theo FR-PAY-13.** Xem lại trước khi bán thật. Phương án khác nếu số đơn khách vãng lai nhiều: bắt đăng nhập khi giỏ có khóa học (viết module nhỏ), hoặc đặt "Tài khoản khách hàng" = Bắt buộc cho cả website (ảnh hưởng người mua sách) | FR-PAY-06, 13; US-043, US-047 | Anh Nam, kế toán | Trước khi bán thật |
-| OI-SRS-15 | Học viên mất điện thoại hoặc đổi mật khẩu: token của ứng dụng vẫn dùng được tới hết 90 ngày, vì Odoo không thu hồi khóa API khi đổi mật khẩu. Hiện chỉ có cách khóa tài khoản hoặc xóa khóa trong phần quản trị. Có cần tự thu hồi khi đổi mật khẩu không? `[Phương án BA: có, thêm vào module]` | FR-APP-03, NFR-17 | Anh Khôi | Trước khi dùng thật ứng dụng |
+| OI-SRS-15 | ~~Đổi mật khẩu không thu hồi token của ứng dụng, vì Odoo giữ khóa API khi đổi mật khẩu~~ **Đã đóng 31/12/2026:** module tự thu hồi token của ứng dụng khi mật khẩu đổi | FR-APP-03, NFR-17 | BA Team | Đã xong |
 | OI-SRS-16 | Ai tạo và giữ khóa ký APK, cất bản dự phòng ở đâu? Mất khóa hoặc đổi khóa thì mọi học viên phải gỡ ứng dụng rồi cài lại, mất bài đã tải và kết quả chưa gửi | FR-APP-25 | Anh Nam, anh Khôi | Trước khi phát APK cho người ngoài nhóm |
 | OI-SRS-17 | Báo cho học viên có bản ứng dụng mới bằng cách nào, và khi nào thì ngừng hỗ trợ bản cũ? APK nội bộ không tự cập nhật | FR-APP-25, IF-09 | Anh Khôi | Trước khi dùng thật ứng dụng |
 | OI-SRS-18 | Chị Trang hoặc chị Hà có cần xem nhật ký đồng bộ để trả lời học viên không? Hiện chỉ nhóm eLearning: Manager đọc được | FR-APP-24 | Chị Trang, chị Hà | Trước khi dùng thật ứng dụng |

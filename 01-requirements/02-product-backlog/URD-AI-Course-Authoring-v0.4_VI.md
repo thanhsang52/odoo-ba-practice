@@ -37,7 +37,7 @@
 | P | Bản thử `streamline_elearning` ngày 20/12/2026 | Những gì đã chạy được, dùng để đánh dấu "Đã làm được trên bản thử" |
 | P2 | Bản thử `streamline_elearning` ngày 23/12/2026 | Chạy thử luồng mua khóa thu phí (đơn S00016, S00019; hóa đơn INV/2026/00001), dùng để đánh dấu trạng thái của UR CR-02 |
 | S12 | Yêu cầu của nhóm dự án ngày 31/12/2026 và `Danh-gia-ung-dung-Android_VI.md` | Ứng dụng Android: đổi được địa chỉ website, tải từng bài, học offline, đồng bộ (CR-03) |
-| P3 | Bản thử ứng dụng ngày 31/12/2026 | Ứng dụng 1.0.2 đến 1.1.1 trên máy ảo Android 16 và một điện thoại thật (Android 13), nối với bản thử bằng cáp USB; dùng để đánh dấu trạng thái của UR CR-03 |
+| P3 | Bản thử ứng dụng ngày 31/12/2026 | Ứng dụng 1.0.2 đến 1.1.2 trên máy ảo Android 16 và một điện thoại thật (Android 13), nối với bản thử bằng cáp USB; dùng để đánh dấu trạng thái của UR CR-03 |
 | P3-GY | Góp ý của nhóm dự án khi dùng thử ứng dụng ngày 31/12/2026 | Nộp bài xong không thấy báo gì; giao diện sơ sài, dễ chán; muốn kết quả được gửi ngay khi làm xong |
 
 ## 1. Giới thiệu
@@ -411,7 +411,7 @@ Mọi yêu cầu trong mục này chờ duyệt CR-03 (BRD OI-19). Ưu tiên kh�
 | UR-57 | Là học viên, tôi muốn biết trước bài nào phải có internet mới làm được | Bài luyện tập, thi thử, ôn câu sai được ghi là làm trên website, và mở được trang đó từ ứng dụng | UC-20 | POL-16, R-17 | S | Làm được; phải đăng nhập lại trên trình duyệt |
 | UR-58 | Là học viên, tôi muốn mở ứng dụng là học tiếp được ngay, không phải tự tìm bài | Trang đầu có sẵn bài tiếp theo của khóa đang học; học xong một bài thì có lối sang bài sau | UC-19, UC-20, UC-21 | IS-09; P3-GY | C | Làm được |
 | UR-59 | Là sponsor, tôi không muốn người không còn học khóa giữ bài đã tải mãi | Bị gỡ khỏi khóa thì bài đã tải bị xóa ở lần kết nối sau; không kết nối thì sau 30 ngày không mở được bài | UC-20, UC-22 | POL-18, BR-23, R-16 | S | Làm được trong kiểm thử tự động; chưa thử trên điện thoại |
-| UR-60 | Là quản trị Odoo, tôi muốn tra được kết quả nào đã gửi từ ứng dụng, để trả lời khi học viên hỏi "sao bài của tôi chưa được tính" | Tra được theo học viên và bài: gửi lúc nào, được nhận hay bị từ chối, vì sao | UC-15, UC-22 | BR-21 `[Đề xuất của BA]` | S | Website đã lưu dữ liệu; chưa có màn hình xem |
+| UR-60 | Là quản trị Odoo, tôi muốn tra được kết quả nào đã gửi từ ứng dụng, để trả lời khi học viên hỏi "sao bài của tôi chưa được tính" | Tra được theo học viên và bài: gửi lúc nào, được nhận hay bị từ chối, vì sao | UC-15, UC-22 | BR-21 `[Đề xuất của BA]` | S | Làm được trong kiểm thử tự động (menu Kết quả từ ứng dụng); anh Khôi chưa dùng thử |
 
 ## 7. Kỳ vọng chất lượng ở mức người dùng
 

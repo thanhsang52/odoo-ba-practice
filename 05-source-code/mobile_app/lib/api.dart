@@ -19,6 +19,9 @@ class OfflineException implements Exception {
   String toString() => 'Không kết nối được tới website. Kiểm tra internet hoặc địa chỉ website.';
 }
 
+/// This computer, seen from the phone (`adb reverse`) or from the emulator.
+const _testHosts = {'localhost', '127.0.0.1', '10.0.2.2'};
+
 /// Turns what the learner typed into a base address: https unless said otherwise.
 String normalizeServer(String input) {
   var value = input.trim();
@@ -27,6 +30,10 @@ String normalizeServer(String input) {
   final uri = Uri.tryParse(value);
   if (uri == null || uri.host.isEmpty || !['http', 'https'].contains(uri.scheme)) {
     throw const FormatException('Địa chỉ website không hợp lệ.');
+  }
+  // checked here too: Dart opens its own connections, which the network rules of Android may not cover
+  if (uri.scheme == 'http' && !_testHosts.contains(uri.host)) {
+    throw const FormatException('Địa chỉ phải bắt đầu bằng https:// để mật khẩu được mã hóa khi gửi đi.');
   }
   return uri.origin;
 }

@@ -1,0 +1,206 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* website_slides_mobile_api
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-31 13:30+0000\n"
+"PO-Revision-Date: 2026-12-31 13:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: website_slides_mobile_api
+#: model:ir.module.module,description:base.module_website_slides_mobile_api
+msgid ""
+"\n"
+"Endpoints used by the Android learner app: sign in, list the courses a learner is\n"
+"enrolled in, download lessons with their quiz, and send back what was done offline.\n"
+"Timed certifications stay online.\n"
+msgstr ""
+"\n"
+"Các đường dẫn cho ứng dụng Android của học viên: đăng nhập, xem các khóa đang học,\n"
+"tải bài kèm trắc nghiệm, và gửi lại kết quả đã học khi không có internet.\n"
+"Bài thi có tính giờ vẫn làm trực tuyến.\n"
+
+#. module: website_slides_mobile_api
+#. odoo-python
+#: code:addons/website_slides_mobile_api/controllers/main.py:0
+msgid "Accounts with two-factor authentication cannot sign in to the app yet."
+msgstr "Tài khoản bật xác thực hai lớp chưa đăng nhập được vào ứng dụng."
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields.selection,name:website_slides_mobile_api.selection__slide_mobile_event__status__already
+msgid "Already Completed"
+msgstr "Đã học từ trước"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.constraint,message:website_slides_mobile_api.constraint_slide_mobile_event_user_uuid_uniq
+msgid "An event of the mobile app can be processed only once."
+msgstr "Mỗi kết quả của ứng dụng chỉ được xử lý một lần."
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields.selection,name:website_slides_mobile_api.selection__slide_mobile_event__status__applied
+msgid "Applied"
+msgstr "Đã tính"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__slide_id
+#: model_terms:ir.ui.view,arch_db:website_slides_mobile_api.slide_mobile_event_view_search
+msgid "Content"
+msgstr "Bài học"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields.selection,name:website_slides_mobile_api.selection__slide_mobile_event__event_type__completed
+msgid "Content Completed"
+msgstr "Đánh dấu đã học"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__create_date
+msgid "Created on"
+msgstr "Được tạo vào"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_res_users__display_name
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_res_users__id
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__uuid
+msgid "Identifier"
+msgstr "Mã kết quả"
+
+#. module: website_slides_mobile_api
+#: model:ir.module.module,summary:base.module_website_slides_mobile_api
+msgid ""
+"JSON API for a mobile app: download lessons, learn offline, sync progress"
+msgstr "API JSON cho ứng dụng di động: tải bài, học offline, đồng bộ tiến độ"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__user_id
+#: model_terms:ir.ui.view,arch_db:website_slides_mobile_api.slide_mobile_event_view_search
+msgid "Learner"
+msgstr "Học viên"
+
+#. module: website_slides_mobile_api
+#: model:ir.model,name:website_slides_mobile_api.model_slide_mobile_event
+msgid "Learning Event Sent by the Mobile App"
+msgstr "Kết quả học gửi từ ứng dụng"
+
+#. module: website_slides_mobile_api
+#: model:ir.actions.act_window,name:website_slides_mobile_api.slide_mobile_event_action
+#: model:ir.ui.menu,name:website_slides_mobile_api.slide_mobile_event_menu
+msgid "Mobile App Results"
+msgstr "Kết quả từ ứng dụng"
+
+#. module: website_slides_mobile_api
+#: model_terms:ir.actions.act_window,help:website_slides_mobile_api.slide_mobile_event_action
+msgid "No result received yet"
+msgstr "Chưa nhận được kết quả nào"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields.selection,name:website_slides_mobile_api.selection__slide_mobile_event__event_type__quiz
+msgid "Quiz Submitted"
+msgstr "Nộp trắc nghiệm"
+
+#. module: website_slides_mobile_api
+#: model_terms:ir.ui.view,arch_db:website_slides_mobile_api.slide_mobile_event_view_list
+#: model_terms:ir.ui.view,arch_db:website_slides_mobile_api.slide_mobile_event_view_search
+msgid "Received on"
+msgstr "Nhận lúc"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields.selection,name:website_slides_mobile_api.selection__slide_mobile_event__status__rejected
+#: model_terms:ir.ui.view,arch_db:website_slides_mobile_api.slide_mobile_event_view_search
+msgid "Rejected"
+msgstr "Bị từ chối"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__reason
+msgid "Rejection Code"
+msgstr "Mã lý do từ chối"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__reason_message
+msgid "Rejection Reason"
+msgstr "Lý do từ chối"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__status
+#: model_terms:ir.ui.view,arch_db:website_slides_mobile_api.slide_mobile_event_view_search
+msgid "Result"
+msgstr "Kết quả"
+
+#. module: website_slides_mobile_api
+#. odoo-python
+#: code:addons/website_slides_mobile_api/models/slide_mobile_event.py:0
+msgid "The learner can no longer open this content"
+msgstr "Học viên không còn xem được bài này"
+
+#. module: website_slides_mobile_api
+#. odoo-python
+#: code:addons/website_slides_mobile_api/models/slide_mobile_event.py:0
+msgid "The quiz changed after the learner downloaded it"
+msgstr "Trắc nghiệm đã đổi sau khi học viên tải bài"
+
+#. module: website_slides_mobile_api
+#. odoo-python
+#: code:addons/website_slides_mobile_api/controllers/main.py:0
+msgid "This content is available online only."
+msgstr "Bài này chỉ học được trên website."
+
+#. module: website_slides_mobile_api
+#. odoo-python
+#: code:addons/website_slides_mobile_api/models/slide_mobile_event.py:0
+msgid "This content is completed by its quiz only"
+msgstr "Bài này chỉ hoàn thành khi làm trắc nghiệm"
+
+#. module: website_slides_mobile_api
+#: model:ir.model.fields,field_description:website_slides_mobile_api.field_slide_mobile_event__event_type
+msgid "Type"
+msgstr "Loại"
+
+#. module: website_slides_mobile_api
+#: model:ir.model,name:website_slides_mobile_api.model_res_users
+msgid "User"
+msgstr "Người dùng"
+
+#. module: website_slides_mobile_api
+#: model_terms:ir.actions.act_window,help:website_slides_mobile_api.slide_mobile_event_action
+msgid ""
+"What learners do in the mobile app is listed here once the app has sent it."
+msgstr ""
+"Những gì học viên làm trong ứng dụng sẽ hiện ở đây sau khi ứng dụng gửi lên."
+
+#. module: website_slides_mobile_api
+#: model:ir.module.module,shortdesc:base.module_website_slides_mobile_api
+msgid "eLearning Mobile API"
+msgstr "API eLearning cho ứng dụng di động"

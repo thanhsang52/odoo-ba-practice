@@ -50,7 +50,10 @@ class TestMobileApi(HttpCase):
 
     def _post(self, path, token=None, status=200, **params):
         headers = {'Authorization': f'Bearer {token}'} if token else {}
-        response = self.url_open(f'/slides_mobile/v1{path}', json=params, headers=headers, method='POST')
+        # A request refused for its token is answered before its body is read; on Windows the
+        # connection may then be reset under the client. Without a body there is nothing left unread.
+        body = None if status == 401 else params
+        response = self.url_open(f'/slides_mobile/v1{path}', json=body, headers=headers, method='POST')
         self.assertEqual(response.status_code, status, response.text)
         return response.json()
 
@@ -147,3 +150,40 @@ class TestMobileApi(HttpCase):
         self.assertEqual([(r['status'], r['reason']) for r in result['results']], [
             ('rejected', 'quiz_required'), ('rejected', 'quiz_changed'), ('rejected', 'quiz_changed')])
         self.assertFalse(self._progress(self.quiz_unit).completed)
+
+    @mute_logger('odoo.http')
+    def test_password_change_signs_the_app_out(self):
+        token, other = self._login(), self._login(self.stranger)
+        rpc_key = self.env['res.users.apikeys'].with_user(self.learner).sudo()._generate('rpc', 'Other key', None)
+        self.learner.password = 'a new password'
+        self._post('/courses', token=token, status=401)
+        self._post('/courses', token=other)
+        self.assertEqual(
+            self.env['res.users.apikeys']._check_credentials(scope='rpc', key=rpc_key), self.learner.id,
+            'keys of other tools are not ours to remove')
+
+    @mute_logger('odoo.http')
+    def test_messages_in_vietnamese(self):
+        self.env.ref('base.lang_vi_VN').active = True
+        self.env['website'].search([]).write({
+            'language_ids': [Command.link(self.env.ref('base.lang_vi_VN').id)],
+            'default_lang_id': self.env.ref('base.lang_vi_VN').id,
+        })
+        video = self.env['slide.slide'].create({
+            'name': 'Video', 'channel_id': self.channel.id, 'slide_category': 'video', 'is_published': True})
+        answer = self._post(f'/lessons/{video.id}', token=self._login(), status=422)
+        self.assertEqual(answer['message'], 'Bài này chỉ học được trên website.')
+
+    def test_event_log(self):
+        token = self._login()
+        self._post('/sync', token=token, events=[
+            {'uuid': 'event-0001', 'type': 'completed', 'lesson_id': self.quiz_unit.id}])
+        manager = new_test_user(self.env, 'mobile_manager', groups='website_slides.group_website_slides_manager')
+        officer = new_test_user(self.env, 'mobile_officer', groups='website_slides.group_website_slides_officer')
+        menu = self.env.ref('website_slides_mobile_api.slide_mobile_event_menu')
+        self.assertIn(menu.id, self.env['ir.ui.menu'].with_user(manager)._visible_menu_ids())
+        self.assertNotIn(menu.id, self.env['ir.ui.menu'].with_user(officer)._visible_menu_ids())
+        event = self.env['slide.mobile.event'].with_user(manager).with_context(lang='en_US').search(
+            [('user_id', '=', self.learner.id)])
+        self.assertEqual((event.slide_id, event.status), (self.quiz_unit, 'rejected'))
+        self.assertEqual(event.reason_message, 'This content is completed by its quiz only')

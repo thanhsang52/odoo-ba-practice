@@ -10,7 +10,8 @@ Website phải cài module `website_slides_mobile_api` (trong `../custom_addons/
 - **Đồng bộ** tự chạy ngay khi làm xong bài nếu đang có mạng, khi ứng dụng đang mở mà có mạng lại, khi mở lại ứng dụng, và khi bấm nút đồng bộ. Ứng dụng đã đóng thì không đồng bộ ngầm.
 - **Không tính trùng:** mỗi kết quả có mã riêng. Gửi lại cùng mã thì website trả kết quả cũ, không tính thêm.
 - **Website chấm lại** mọi bài trắc nghiệm. Bài đã đổi câu hỏi sau khi tải thì kết quả cũ bị từ chối, và ứng dụng báo học viên tải lại.
-- **Token đăng nhập** có hạn 90 ngày, lưu trong vùng bảo mật của Android, chỉ mở được API này.
+- **Token đăng nhập** có hạn 90 ngày, lưu trong vùng bảo mật của Android, chỉ mở được API này. Đổi mật khẩu trên website thì mọi máy phải đăng nhập lại.
+- **Tra kết quả đã nhận:** trong Odoo, mở eLearning → Báo cáo → Kết quả từ ứng dụng (cần quyền eLearning: Manager).
 
 ## Giao diện
 
