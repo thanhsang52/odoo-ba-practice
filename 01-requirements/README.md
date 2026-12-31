@@ -2,12 +2,12 @@
 
 | Thư mục con | Bước | Bản hiện hành |
 |---|---|---|
-| [01-brd/](01-brd/) | 1 | `BRD-AI-Course-Authoring-v0.7_VI.md` (+ bản Word): doanh nghiệp cần gì và vì sao |
-| [01-brd/decision-papers/](01-brd/decision-papers/) | 1 | Các bản đánh giá gửi sponsor để ra quyết định: gom các hạng vào một khóa (CR-01, nguồn S8), dựng khóa Streamline English Departures |
-| [02-product-backlog/](02-product-backlog/) | 2 | `URD-AI-Course-Authoring-v0.2_VI.md`: người dùng cần làm được gì. `use-case/`: sơ đồ use case (PlantUML, PNG, SVG). `UserStories_OdooAICourse_v0.2.md`: 41 user story theo 11 Epic, có tiêu chí chấp nhận |
-| [03-supplementary/](03-supplementary/) | 3 | `SRS-AI-Course-Authoring-v0.3_VI.md`: yêu cầu chức năng, phân quyền, quy tắc nghiệp vụ, NFR. `business-workflows/`: quy trình làm khóa học (BPMN). `BangDuyet_OdooAICourse_v0.1.xlsx`: mẫu bảng duyệt câu hỏi |
+| [01-brd/](01-brd/) | 1 | `BRD-AI-Course-Authoring-v0.10_VI.md`: doanh nghiệp cần gì và vì sao |
+| [01-brd/decision-papers/](01-brd/decision-papers/) | 1 | Các bản đánh giá gửi sponsor để ra quyết định: gom các hạng vào một khóa (CR-01, nguồn S8), dựng khóa Streamline English Departures, ứng dụng Android học offline (CR-03, nguồn S12) |
+| [02-product-backlog/](02-product-backlog/) | 2 | `URD-AI-Course-Authoring-v0.4_VI.md`: người dùng cần làm được gì. `use-case/`: sơ đồ use case (PlantUML, PNG, SVG). `UserStories_OdooAICourse_v0.3.md`: 51 user story theo 12 Epic, có tiêu chí chấp nhận (chưa có CR-03) |
+| [03-supplementary/](03-supplementary/) | 3 | `SRS-AI-Course-Authoring-v0.5_VI.md`: yêu cầu chức năng, phân quyền, quy tắc nghiệp vụ, NFR. `business-workflows/`: quy trình làm khóa học (BPMN). `BangDuyet_OdooAICourse_v0.1.xlsx`: mẫu bảng duyệt câu hỏi |
 
-Mỗi thư mục con có `archive/` chứa các bản cũ (BRD v0.1–v0.6, URD v0.1, SRS v0.1–v0.2).
+Mỗi thư mục con có `archive/` chứa các bản cũ (BRD v0.1–v0.9, URD v0.1–v0.3, SRS v0.1–v0.4).
 
 ## Đầu vào
 
