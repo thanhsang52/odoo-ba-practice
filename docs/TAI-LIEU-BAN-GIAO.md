@@ -229,6 +229,7 @@ cd "d:\tai-lieu-khoa-hoc\BAC\AI cho BA\Practice\OdooCE test\OdooCE20"
 ```
 
 - Trang khóa học: http://localhost:8070/slides. Tài khoản học viên thử: `hocvien` / `hocvien123`.
+- Ứng dụng Android học offline (CR-03): module `website_slides_mobile_api` đã cài vào `streamline_elearning` ngày 31/12/2026. Cách cài app lên điện thoại: `05-source-code/mobile_app/README.md`. Bản sao lưu trước khi cài: `streamline_elearning_truoc_mobile_api_2026-12-31.dump`.
 - Câu hỏi lấy từ `00-input/sources/sathachlaixe/`. Hai script `dung_khoa_lai_xe.py` (dựng từng hạng) và `gom_khoa_lai_xe.py` (gom vào một khóa) và cách chạy: `05-source-code/scripts/README.md`.
 - Quản trị: các hạng nằm ở thẻ **Lộ trình** của khóa. Mỗi bài có ô **Lộ trình**; để trống là bài chung cho mọi hạng.
 - Giải thích đáp án và ôn câu sai nằm trong module `05-source-code/custom_addons/survey_answer_review/`. Muốn sửa lời giải thích: vào Khảo sát, mở bài thi, mở câu hỏi, chọn thẻ **Giải thích**. Bài luyện tập và bài thi thử có bản câu hỏi riêng, nên phải sửa ở cả hai bài.
