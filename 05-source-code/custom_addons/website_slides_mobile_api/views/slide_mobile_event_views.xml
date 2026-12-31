@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="slide_mobile_event_view_search" model="ir.ui.view">
+        <field name="name">slide.mobile.event.view.search</field>
+        <field name="model">slide.mobile.event</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="user_id"/>
+                <field name="slide_id"/>
+                <filter string="Rejected" name="filter_rejected" domain="[('status', '=', 'rejected')]"/>
+                <separator/>
+                <filter string="Received on" name="filter_create_date" date="create_date"/>
+                <group>
+                    <filter string="Learner" name="groupby_user_id" context="{'group_by': 'user_id'}"/>
+                    <filter string="Content" name="groupby_slide_id" context="{'group_by': 'slide_id'}"/>
+                    <filter string="Result" name="groupby_status" context="{'group_by': 'status'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="slide_mobile_event_view_list" model="ir.ui.view">
+        <field name="name">slide.mobile.event.view.list</field>
+        <field name="model">slide.mobile.event</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="create_date" string="Received on"/>
+                <field name="user_id"/>
+                <field name="slide_id"/>
+                <field name="event_type"/>
+                <field name="status" widget="badge" decoration-success="status == 'applied'"
+                    decoration-info="status == 'already'" decoration-danger="status == 'rejected'"/>
+                <field name="reason_message"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="slide_mobile_event_action" model="ir.actions.act_window">
+        <field name="name">Mobile App Results</field>
+        <field name="res_model">slide.mobile.event</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No result received yet</p>
+            <p>What learners do in the mobile app is listed here once the app has sent it.</p>
+        </field>
+    </record>
+
+    <menuitem
+        id="slide_mobile_event_menu"
+        parent="website_slides.website_slides_menu_report"
+        action="slide_mobile_event_action"
+        groups="website_slides.group_website_slides_manager"
+        sequence="100"/>
+</odoo>

@@ -116,6 +116,9 @@ void main() {
     expect(normalizeServer(' shop.vn/slides '), 'https://shop.vn');
     expect(normalizeServer('http://localhost:8070/'), 'http://localhost:8070');
     expect(() => normalizeServer('ftp://shop.vn'), throwsFormatException);
+    for (final address in ['http://shop.vn', 'HTTP://shop.vn:8070', 'http://localhost.shop.vn', 'http://localhost@shop.vn']) {
+      expect(() => normalizeServer(address), throwsFormatException, reason: address);
+    }
     expect(() => normalizeServer(' '), throwsFormatException);
   });
 

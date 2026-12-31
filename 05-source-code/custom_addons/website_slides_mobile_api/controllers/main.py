@@ -13,11 +13,11 @@ from odoo.fields import Domain
 from odoo.http import request
 
 from odoo.addons.website_slides.controllers.main import WebsiteSlides
+from odoo.addons.website_slides_mobile_api.models.res_users import MOBILE_TOKEN_SCOPE
 
 _logger = logging.getLogger(__name__)
 
 API_VERSION = 1
-TOKEN_SCOPE = 'slides_mobile'
 TOKEN_DAYS = 90
 MAX_EVENTS = 200
 # documents (PDF) are left out: the app has no viewer for them yet
@@ -31,7 +31,7 @@ def mobile_route(path, **kwargs):
     # The token scope is specific: it opens these routes only, not the whole RPC API.
     return http.route(
         f'/slides_mobile/v{API_VERSION}{path}', **{
-            'type': 'json2', 'auth': 'bearer', 'bearer_scope': TOKEN_SCOPE, 'methods': ['POST'],
+            'type': 'json2', 'auth': 'bearer', 'bearer_scope': MOBILE_TOKEN_SCOPE, 'methods': ['POST'],
             'website': True, 'multilang': False, 'sitemap': False, 'save_session': False,
             **kwargs,
         })
@@ -51,7 +51,7 @@ class WebsiteSlidesMobile(WebsiteSlides):
         # sudo: learners cannot read the API keys model; limited to their own device
         request.env['res.users.apikeys'].sudo().search([
             ('user_id', '=', user.id),
-            ('scope', '=', TOKEN_SCOPE),
+            ('scope', '=', MOBILE_TOKEN_SCOPE),
             ('name', '=', self._mobile_token_name(device_id)),
         ])._remove()
 
@@ -73,7 +73,7 @@ class WebsiteSlidesMobile(WebsiteSlides):
         expiration_date = fields.Datetime.now() + timedelta(days=TOKEN_DAYS)
         # sudo: portal users may only create keys that last one day
         token = request.env['res.users.apikeys'].with_user(user).sudo()._generate(
-            TOKEN_SCOPE, token_name, expiration_date)
+            MOBILE_TOKEN_SCOPE, token_name, expiration_date)
         return {
             'token': token,
             'expires_at': fields.Datetime.to_string(expiration_date),
