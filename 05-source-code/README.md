@@ -8,6 +8,8 @@ Mã nguồn gốc của Odoo 20.0 nằm ở `OdooCE20/` tại gốc repo, không
 | `custom_addons/survey_answer_review/` | Giải thích đáp án và cho làm lại các câu sai sau khi nộp bài (Surveys) |
 | `custom_addons/website_slides_track/` | Một khóa eLearning có nhiều lộ trình (hạng lái xe, trình độ tiếng Anh…) |
 | `custom_addons/website_slides_quiz_retake/` | Cho học viên làm lại trắc nghiệm của bài học |
+| `custom_addons/website_slides_mobile_api/` | API cho ứng dụng Android: đăng nhập, tải bài, đồng bộ tiến độ (CR-03) |
+| `mobile_app/` | Ứng dụng Android học offline, viết bằng Flutter. Xem [mobile_app/README.md](mobile_app/README.md) |
 | `scripts/` | Script dựng khóa ôn thi lý thuyết lái xe và khóa Streamline English Departures. Xem [scripts/README.md](scripts/README.md) |
 
 ## Chạy
